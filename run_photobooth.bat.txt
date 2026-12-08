@@ -1,0 +1,2 @@
+@echo off
+pythonw "C:\Users\DELL\Documents\photobooth app\camera restyle.py"
